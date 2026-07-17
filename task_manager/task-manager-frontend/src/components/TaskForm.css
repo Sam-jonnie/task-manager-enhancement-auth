@@ -1,0 +1,62 @@
+.task-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  backdrop-filter: blur(16px);
+  padding: 16px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.task-form-input {
+  flex: 1 1 200px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border-soft);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-primary);
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.task-form-input::placeholder {
+  color: var(--text-muted);
+}
+
+.task-form-input:focus {
+  border-color: var(--ring-fill);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.task-form-input-desc {
+  flex: 2 1 260px;
+}
+
+.task-form-button {
+  flex: 0 0 auto;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  font-family: "Sora", sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  color: #ffffff;
+  background: var(--gradient-accent);
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.task-form-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+}
+
+.task-form-button:focus-visible,
+.task-form-input:focus-visible {
+  outline: 2px solid var(--ring-fill);
+  outline-offset: 2px;
+}

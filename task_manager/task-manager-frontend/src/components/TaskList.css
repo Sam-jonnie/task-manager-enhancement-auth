@@ -1,0 +1,22 @@
+.task-list {
+  list-style: none;
+}
+
+.task-list-empty {
+  text-align: center;
+  padding: 48px 20px;
+  color: var(--text-muted);
+}
+
+.task-list-empty p {
+  font-family: "Sora", sans-serif;
+  font-size: 16px;
+  color: var(--text-primary);
+}
+
+.task-list-empty-sub {
+  font-family: "Inter", sans-serif !important;
+  font-size: 13px !important;
+  color: var(--text-muted) !important;
+  margin-top: 4px;
+}
